@@ -16,5 +16,8 @@ public class Numbers07 {
         for (int i = 0; i < myNumbers.length; i++) {
             System.out.println("Panjang baris ke-" + (i + 1) + ": " + myNumbers[i].length);
         }
+
+        myNumbers[0] = new int[7];
+        System.out.println(myNumbers.length + " : " + myNumbers[0].length);
     }
 }
