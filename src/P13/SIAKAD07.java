@@ -5,7 +5,21 @@ import java.util.Scanner;
 public class SIAKAD07 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int[][] nilai = new int[4][3];
+        int baris, kolom;
+        // int[][] nilai = new int[4][3];
+        int[][] nilai;
+
+        do {
+            System.out.print("Masukkan jumlah mahasiswa: ");
+            baris = sc.nextInt();
+            System.out.print("Masukkan jumlah mata kuliah: ");
+            kolom = sc.nextInt();
+            if (baris < 1 || kolom < 1) {
+                System.out.println("Baris dan kolom minimal 1");
+            }
+        } while (baris < 1 || kolom < 1);
+
+        nilai = new int[baris][kolom];
 
         for (int i = 0; i < nilai.length; i++) {
             System.out.println("Input nilai mahasiswa ke-" + (i + 1));
@@ -14,9 +28,9 @@ public class SIAKAD07 {
             for (int j = 0; j < nilai[i].length; j++) {
                 System.out.print("Nilai mata kuliah " + (j + 1) + ": ");
                 nilai[i][j] = sc.nextInt();
-
+                totalPerSiswa += nilai[i][j];
             }
-            System.out.println("Nilai rata-rata: " + totalPerSiswa / nilai[i].length);
+            System.out.println("Nilai rata-rata: " + (totalPerSiswa / nilai[i].length));
 
         }
 
