@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class Tugas107 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int banyakResponden = 3, banyakPertanyaan = 2, jawaban;
+        int banyakResponden = 10, banyakPertanyaan = 6, jawaban;
         int[][] survei = new int[banyakResponden][banyakPertanyaan];
         double rataPerResponden, rataPerPertanyaan, rataSeluruh;
 
